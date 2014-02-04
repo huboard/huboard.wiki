@@ -1,1 +1,1 @@
-Table of contents: * [[Contributing]] 
+Table of contents: * [[Contributing]] # Guide to customizing you HuBoard  1. [[Customizing columns with GitHub labels|Home#labels-explained]]<a name="labels-explained" href="Home#labels-explained">#</a> Customizing columns with GitHub labels 
