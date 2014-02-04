@@ -1,1 +1,1 @@
-Welcome to the huboard wiki!
+Table of contents: * [[Contributing]] 
