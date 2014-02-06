@@ -1,10 +1,9 @@
 # Deploy To Heroku
 
-**Please use the latest stable tag if you are hosting your own instance of huboard.**
 
-# Warning - the deployment instructions are out of date.
-# Huboard now requires memcached and couchdb. Please help me update the
-# documentation
+> Warning - the deployment instructions are out of date.
+> Huboard now requires memcached and couchdb. Please help me update the
+> documentation
 
 
 [huboard.com](http://huboard.com) is fully operational and free. If you feel the need to host your own instance
