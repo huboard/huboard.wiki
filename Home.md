@@ -1,1 +1,80 @@
-Table of contents: * [[Contributing]]  * [[Extending HuBoard|Developing]]  * [[Deploying HuBoard|Deploying]] ## Guide to customizing you HuBoard  1. [[Customizing column titles|Home#labels-explained]]  1. [[Customizing column order|Home#labels-explained]]  1. [[Configuring work in progress limits|Home#labels-explained]]  2. [[Linking repositories together|Home#linking-repositories]]#### <a name="labels-explained" href="Home#labels-explained">#</a> Customizing columns with GitHub labels ***Add labels to your repository with the following pattern>  # - Title <= 3Where:>  '#' == index of column> 'Title' == column header> '<= 3' == Work in progress limitExample:>  0 - Backlog>  1 - Ready <= 5>  2 - Working <= 3>  3 - DoneThe number represents the index of the column and the will be the column header the last part represents the work in progress limit.#### <a name="linking-repositories" href="Home#linking-repositories">#</a> How to link repositories together***Add labels to your repository with the following pattern>  Link <=> username/repoExample:> Link <=> rauhryan/gheeReciprocal links must be present in any two repositories that are tobe linked together.For help distiguishing cards add a custom color to label and huboardwill add a border to issues belonging to the linked boardNote:    linked boards will aggregate milestone and label together.Milestones are aggregated by the title and **must** be exactly thesame in order to work. Labels are aggregated by the label's name thelabels **name and color** must match in order to work.
+Table of contents:
+
+ * [[Contributing]] 
+ * [[Extending HuBoard|Developing]] 
+ * [[Deploying HuBoard|Deploying]] 
+
+## Guide to customizing you HuBoard
+
+  1. [[Customizing column titles|Home#labels-explained]]
+  1. [[Customizing column order|Home#labels-explained]]
+  1. [[Configuring work in progress limits|Home#labels-explained]]
+  2. [[Linking repositories together|Home#linking-repositories]]
+
+
+
+#### <a name="labels-explained" href="Home#labels-explained">#</a> Customizing columns with GitHub labels 
+
+***
+
+##### General overview
+HuBoard relies on specially formatted labels in your project to work. HuBoard label use the following pattern.
+
+>  # - Title <= 3
+
+Where:
+
+>  '#' == index of column
+
+> 'Title' == column header
+
+> '<= 3' == Work in progress limit
+
+HuBoard's default agile configuration:
+
+>  0 - Backlog
+
+>  1 - Ready <= 5
+
+>  2 - Working <= 3
+
+>  3 - Done
+
+##### Changing the order of columns
+
+HuBoard uses the first part of the label to order the columns of your board. It tries to be as forgiving as possible when it orders your labels. An example use case is that you want to add an extra column to your HuBoard called design. You would simply add a label called `3 - Design` and rename the Done label from `3 - Done` to `4 - Done`
+
+##### Changing the name of the column
+
+HuBoard uses what ever you up in the middle of the label as the column title. If you ever want to change the title of a column in HuBoard simply rename the label but be careful not to affect the order of WIP limit.
+
+##### Adding a WIP limit to your HuBoard.
+Limited WIP is one of the [six core practices](http://en.wikipedia.org/wiki/Kanban_(development)#Six_core_practices) of Kanban. Heres what it looks like if in HuBoard     
+    
+![wip limit](http://f.cl.ly/items/1S1M031Y3R1G252M0c1O/Screen%20Shot%202014-02-06%20at%205.02.03%20PM.png)
+
+You can easily add a WIP limit to any column by adding `<= #` at end of your column label. It's an attempt to make it as english as possible. So a label like `2 - Working <= 4` reads, the second column on the board, titled working, allows less than or equal to 4 issues of limited work in progress.
+
+#### <a name="linking-repositories" href="Home#linking-repositories">#</a> How to link repositories together
+
+***
+
+Add labels to your repository with the following pattern
+
+>  Link <=> username/repo
+
+Example:
+
+> Link <=> rauhryan/ghee
+
+Reciprocal links must be present in any two repositories that are to
+be linked together.
+
+For help distiguishing cards add a custom color to label and huboard
+will add a border to issues belonging to the linked board
+
+Note:
+    linked boards will aggregate milestone and label together.
+Milestones are aggregated by the title and **must** be exactly the
+same in order to work. Labels are aggregated by the label's name the
+labels **name and color** must match in order to work.
