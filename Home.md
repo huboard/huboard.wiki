@@ -18,7 +18,7 @@ Table of contents:
 ***
 
 ##### General overview
-HuBoard relies on specially formatted labels in your project to work. HuBoard label use the following pattern.
+HuBoard relies on specially formatted labels in your project to work. HuBoard labels use the following pattern.
 
 >  # - Title <= 3
 
@@ -46,10 +46,10 @@ HuBoard uses the first part of the label to order the columns of your board. It 
 
 ##### Changing the name of the column
 
-HuBoard uses what ever you up in the middle of the label as the column title. If you ever want to change the title of a column in HuBoard simply rename the label but be careful not to affect the order of WIP limit.
+HuBoard uses what ever you put in the middle of the label as the column title. If you ever want to change the title of a column in HuBoard simply rename the label but be careful not to affect the order or the WIP limit.
 
 ##### Adding a WIP limit to your HuBoard.
-Limited WIP is one of the [six core practices](http://en.wikipedia.org/wiki/Kanban_(development)#Six_core_practices) of Kanban. Heres what it looks like if in HuBoard     
+Limited WIP (work in progress) is one of the [six core practices](http://en.wikipedia.org/wiki/Kanban_(development)#Six_core_practices) of Kanban. Heres what it looks like if in HuBoard     
     
 ![wip limit](http://f.cl.ly/items/1S1M031Y3R1G252M0c1O/Screen%20Shot%202014-02-06%20at%205.02.03%20PM.png)
 
