@@ -23,7 +23,7 @@ repo_full_name | string | used to identify the GitHub repository ie; `rauhryan/h
 Triggered when a user drags a card into a new column
 
 ##### meta.action
-    moved
+  `moved`
 
 
 ##### Payload
@@ -36,7 +36,7 @@ previous | object | the previous column the issues was dragged from
 ### IssueReorderedEvent
 
 ##### meta.action
-    reordered
+  `reordered`
 
 Triggered when a user reorders an issue in the same column
 
@@ -49,7 +49,7 @@ column | object | the column the issue is in
 ### IssueAssignedEvent
 
 ##### meta.action
-    assigned
+  `assigned`
 
 Triggered when a user assigns an issue
 
@@ -62,7 +62,7 @@ user | object | a slimmed down [github user](http://developer.github.com/v3/user
 ### IssueMilestoneChangedEvent
 
 ##### meta.action
-    milestone_changed
+  `milestone_changed`
 
 Triggered when a user drags an issue into a milestone
 
@@ -75,7 +75,7 @@ milestone | object | the [github milestone](http://developer.github.com/v3/issue
 ### IssueClosedEvent
 
 ##### meta.action
-    issue_closed
+  `issue_closed`
 
 Triggered when a user closed an issue in HuBoard
 
@@ -88,7 +88,7 @@ issue | object | the [github issue](http://developer.github.com/v3/issues/#respo
 ### IssueOpenedEvent
 
 ##### meta.action
-    issue_opened
+  `issue_opened`
 
 Triggered when a user opens an issue in HuBoard
 
@@ -101,7 +101,7 @@ issue | object | the [github issue](http://developer.github.com/v3/issues/#respo
 ### IssueRepenedEvent
 
 ##### meta.action
-    issue_reopened
+  `issue_reopened`
 
 Triggered when a user reopens an issue in HuBoard
 
