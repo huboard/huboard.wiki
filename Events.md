@@ -15,9 +15,6 @@ correlationId | string | special string used by HuBoard to related events piped 
 repo_full_name | string | used to identify the GitHub repository ie; `rauhryan/huboard`
 
 
-[Test link](Events#event-meta)
-
-***
 ### IssueMovedEvent
 
 Triggered when a user drags a card into a new column
@@ -103,6 +100,7 @@ Key | Type | Description
 issue | object | the [github issue](http://developer.github.com/v3/issues/#response) that was moved
 
 
+***
 ### IssueRepenedEvent
 
 ##### meta.action
