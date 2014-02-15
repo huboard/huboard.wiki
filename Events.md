@@ -17,7 +17,7 @@ repo_full_name | string | used to identify the GitHub repository ie; `rauhryan/h
 
 [Test link](Events#event-meta)
 
-
+***
 ### IssueMovedEvent
 
 Triggered when a user drags a card into a new column
@@ -33,6 +33,7 @@ issue | object | the [github issue](http://developer.github.com/v3/issues/#respo
 column | object | the destination column
 previous | object | the previous column the issues was dragged from
 
+***
 ### IssueReorderedEvent
 
 ##### meta.action
@@ -46,6 +47,7 @@ Key | Type | Description
 issue | object | the [github issue](http://developer.github.com/v3/issues/#response) that was moved
 column | object | the column the issue is in
 
+***
 ### IssueAssignedEvent
 
 ##### meta.action
@@ -59,6 +61,7 @@ Key | Type | Description
 issue | object | the [github issue](http://developer.github.com/v3/issues/#response) that was moved
 user | object | a slimmed down [github user](http://developer.github.com/v3/users/#response-3) of the signed in user who triggered the event
 
+***
 ### IssueMilestoneChangedEvent
 
 ##### meta.action
@@ -72,6 +75,7 @@ Key | Type | Description
 issue | object | the [github issue](http://developer.github.com/v3/issues/#response) that was moved
 milestone | object | the [github milestone](http://developer.github.com/v3/issues/milestones/#response-1) 
 
+***
 ### IssueClosedEvent
 
 ##### meta.action
@@ -85,6 +89,7 @@ Key | Type | Description
 issue | object | the [github issue](http://developer.github.com/v3/issues/#response) that was moved
 
 
+***
 ### IssueOpenedEvent
 
 ##### meta.action
