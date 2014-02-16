@@ -6,7 +6,7 @@ Table of contents:
  * [[API|Events]]
    * [[Working with webhooks|Events]]
 
-## Guide to customizing you HuBoard
+## Guide to customizing your HuBoard
 
   1. [[Customizing column titles|Home#labels-explained]]
   1. [[Customizing column order|Home#labels-explained]]
