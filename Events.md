@@ -5,7 +5,7 @@ and a  unique `payload` object that is determined by its event type.
 
 The meta key will always contain the following data:
 
-<a name='event-meta' href="Events#event-meta">#</a>Key | Type | Description
+ Key | Type | Description
 ---- | ---- | ----
 action | string | the name of the event
 identifier | number:string | a number or string used to identify what entity caused the event, usually the issue number
