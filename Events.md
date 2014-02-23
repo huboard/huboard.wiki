@@ -13,6 +13,7 @@ timestamp | string | iso8601 timestamp of when the event was created
 user | object | a slimmed down [github user](http://developer.github.com/v3/users/#response-3) of the signed in user who triggered the event
 correlationId | string | special string used by HuBoard to related events piped to the client
 repo_full_name | string | used to identify the GitHub repository ie; `rauhryan/huboard`
+origin | object | contains server origin information such as the server scheme and host ie; scheme : https, host: huboard.com
 
 
 ### IssueMovedEvent
@@ -47,7 +48,11 @@ previous | object | the previous column the issues was dragged from
             "email": null
         },
         "correlationId": "0cc01aff-44b9-4452-c1cc-6d60e9e6280c",
-        "repo_full_name": "trevorah/test-repo"
+        "repo_full_name": "trevorah/test-repo",
+        "origin" : {
+           scheme: "https",
+           host: "huboard.com"
+        }
     },
     "payload": {
         "issue": {
@@ -227,3 +232,17 @@ Key | Type | Description
 ---- | ---- | ----
 issue | object | the [github issue](http://developer.github.com/v3/issues/#response) that was moved
 
+
+***
+### IssueStatusChangedEvent
+
+##### meta.action
+  `issue_status_changed`
+
+Triggered when a user changes the status of an issue to `blocked` or `ready`
+
+##### Payload
+Key | Type | Description
+---- | ---- | ----
+issue | object | the [github issue](http://developer.github.com/v3/issues/#response) that was moved
+action | string | the action taken on the issue `blocked`, `unblocked`, `ready`, `unready`
