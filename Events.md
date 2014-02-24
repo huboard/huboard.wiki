@@ -222,7 +222,7 @@ issue | object | the [github issue](http://developer.github.com/v3/issues/#respo
 
 
 ***
-### IssueRepenedEvent
+### IssueReopenedEvent
 
 ##### meta.action
   `issue_reopened`
