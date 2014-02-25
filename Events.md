@@ -3,7 +3,7 @@
 Each event that HuBoard emits has a similar JSON schema with a standard `meta` hash
 and a  unique `payload` object that is determined by its event type.
 
-> Note: It's a strong possibility that HuBoard will send duplicate events for the `opened`, `closed`, and `reopened` event. This can occur if you have GitHub configured to send webhooks into HuBoard. Creating an issue from HuBoard will send a webhook event to your server, but that will trigger GitHub to send an event to HuBoard, which will trigger a message to be published to your server, thus causing a duplicate event. Since HuBoard is so tightly integrated with GitHub issues is quite possible that you are also receiving events from GitHub's webhook system which means that you could potentially receive 3 events (2 from HuBoard and 1 from GitHub) for an `opened`, `closed`, or `reopened` event. Its a very good idea to make sure your event handlers for  `opened`, `closed`, and `reopened` are idempotent 
+> Note: HuBoard will do it's best to republish events that HuBoard receives from GitHub's issue webhook. So as long as you have HuBoard configured to receive webhooks from GitHub they will be transformed and published as HuBoard events. So if you have both integrations enable you will receive double events. 
 
 The meta key will always contain the following data:
 
