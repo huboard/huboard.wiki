@@ -54,3 +54,35 @@ Customize your values and run the following from your project root:
 ## 4. Deploy
 
     git push heroku master
+
+
+## 5. Notes after making it work
+
+1. Create the app in the us (you'll need cloudant which is not available in europe)
+
+```
+heroku apps:create ---stack cedar
+```
+
+2. Add the following addons to your heroku app (all available in free version)
+- Newrelic
+- Memcachier
+- Cloudant
+
+3. Add the following environment variables
+
+```
+COUCH_DATABASE:      huboard
+COUCH_URL:           <CLOUDANT_URL> # environment variable added with the Cloudant Addon
+GITHUB_API_ENDPOINT: https://api.github.com/
+GITHUB_CLIENT_ID:    <GITHUB_CLIENT_ID>
+GITHUB_SECRET:       <GITHUB_SECRET>
+GITHUB_WEB_ENDPOINT: https://github.com/
+SECRET_KEY:          <secret_key>
+SESSION_SECRET:      <session_secret>
+SOCKET_BACKEND:      <http://<appname>.herokuapp.com> # Not 100% that we need this one ...
+SOCKET_SECRET:       <socket_secret>
+```
+
+Finally, I made a fork for removing the payment system, and other things that are not necessary...
+If requested, it is here: https://github.com/copass/huboard
