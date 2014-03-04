@@ -86,3 +86,5 @@ SOCKET_SECRET:       <socket_secret>
 
 Finally, I made a fork for removing the payment system, and other things that are not necessary...
 If requested, it is here: https://github.com/copass/huboard
+
+EDIT: setting RACK_ENV to staging will also skip the payment system
