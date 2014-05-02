@@ -3,8 +3,9 @@ Table of contents:
  * [[Contributing]] 
  * [[Extending HuBoard|Developing]] 
  * [[Deploying HuBoard|Deploying]] 
- * [[API|Events]]
+ * API
    * [[Working with webhooks|Events]]
+   * [[Conventions & Embedding Data|Conventions]]
 
 ## Guide to customizing your HuBoard
 
