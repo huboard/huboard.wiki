@@ -2,21 +2,18 @@
 
 ## Install Dependencies
 
-    gem install bundler
-    bundle install
+    gem install librarian-puppet
 
 ## Install vagrant
 
 [Download](http://www.vagrantup.com/downloads.html) vagrant and install it along with vmware or 
 virtualbox
 
-    librarian-chef install
+    librarian-puppet install
     vagrant up 
     vagrant ssh
-    cd /vagrant
+    cd /opt/huboard
     bundle exec shotgun -o 0.0.0.0
-
-`vagrant up couch` will create and provision a vm with couchdb and memcached installed and configured properly
 
 ## Register App For Github OAuth
 
