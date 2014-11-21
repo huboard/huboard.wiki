@@ -61,7 +61,7 @@ Customize your values and run the following from your project root:
 1. Create the app in the us (you'll need cloudant which is not available in europe)
 
   ```
-  heroku apps:create ---stack cedar
+  heroku apps:create --stack cedar
   ```
 
 2. Add the following addons to your heroku app (all available in free version)
