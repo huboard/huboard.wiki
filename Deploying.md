@@ -25,7 +25,7 @@ Bundle:
 
 Create the app:
 
-    heroku apps:create ---stack cedar
+    heroku apps:create --stack cedar
 
 or, if you'd prefer to name your app yourself:
 
