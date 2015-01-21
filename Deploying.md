@@ -49,7 +49,8 @@ Customize your values and run the following from your project root:
       GITHUB_CLIENT_ID='<your-github-oauth-client>' \
       GITHUB_SECRET='<your-github-oauth-secret>' \
       SECRET_KEY='<your-random-secret-key>' \
-      SESSION_SECRET='<your-complex-session-secret>' 
+      SESSION_SECRET='<your-complex-session-secret>' \
+      HUBOARD_ENV='oss'
 
 ## 4. Deploy
 
