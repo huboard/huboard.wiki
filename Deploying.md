@@ -52,40 +52,23 @@ Customize your values and run the following from your project root:
       SESSION_SECRET='<your-complex-session-secret>' \
       HUBOARD_ENV='oss'
 
+Next, set up some addons, these are all at the free tier:
+
+    heroku addons:add newrelic:stark # or just newrelic
+    heroku addons:add memcachier
+
+Finally, we need a CouchDB install. There used to be a Cloudant plugin on Heroku, but apparently it's been pulled so you'll need to [sign up for a Cloudant account](https://cloudant.com) and manually configure Heroku for it:
+
+    heroku config:add \
+      COUCH_DATABASE=huboard \
+      COUCH_URL=https://<account>.cloudant.com/_all_dbs
+
 ## 4. Deploy
 
     git push heroku master
 
+## 5. Log In and Authorize
 
-## 5. Notes after making it work
+You should now be able to point your browser at your Heroku app URL, and log in via your Github account.
 
-1. Create the app in the us (you'll need cloudant which is not available in europe)
-
-  ```
-  heroku apps:create --stack cedar
-  ```
-
-2. Add the following addons to your heroku app (all available in free version)
-  - Newrelic
-  - Memcachier
-  - Cloudant
-
-3. Add the following environment variables
-
-```
-COUCH_DATABASE:      huboard
-COUCH_URL:           <CLOUDANT_URL> # environment variable added with the Cloudant Addon
-GITHUB_API_ENDPOINT: https://api.github.com/
-GITHUB_CLIENT_ID:    <GITHUB_CLIENT_ID>
-GITHUB_SECRET:       <GITHUB_SECRET>
-GITHUB_WEB_ENDPOINT: https://github.com/
-SECRET_KEY:          <secret_key>
-SESSION_SECRET:      <session_secret>
-SOCKET_BACKEND:      <http://<appname>.herokuapp.com> # Not 100% that we need this one ...
-SOCKET_SECRET:       <socket_secret>
-```
-
-Finally, I made a fork for removing the payment system, and other things that are not necessary...
-If requested, it is here: https://github.com/copass/huboard
-
-EDIT: setting RACK_ENV to staging will also skip the payment system
+If you check out the app's dashboard in heroku, you'll see that there's setup for `web`, `faye`, and `worker` processes. I'm not sure what the latter two process, but the app seems fully functional to me with just a single `web` dyno.
