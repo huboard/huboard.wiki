@@ -54,8 +54,8 @@ Customize your values and run the following from your project root:
 
 Next, set up some addons, these are all at the free tier:
 
-    heroku addons:add newrelic:stark # or just newrelic
-    heroku addons:add memcachier
+    heroku addons:create newrelic:stark # or just newrelic
+    heroku addons:create memcachier
 
 Finally, we need a CouchDB install. There used to be a Cloudant plugin on Heroku, but apparently it's been pulled so you'll need to [sign up for a Cloudant account](https://cloudant.com) and manually configure Heroku for it:
 
