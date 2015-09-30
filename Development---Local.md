@@ -1,13 +1,21 @@
-# How To Run Locally
+# Running HuBoard Locally
+
+## Clone from the Active Development Repo (HuBoard-Web)
+
+    git clone git@github.com:huboard/huboard-web.git
+
+## Choose your ruby
+
+    rvm use 2.2.1
 
 ## Install Dependencies
 
+    gem install puppet
     gem install librarian-puppet
 
-## Install vagrant
+## Setup Vagrant with a Virtual Machine
 
-[Download](http://www.vagrantup.com/downloads.html) vagrant and install it along with vmware or 
-virtualbox
+Download [Vagrant](http://www.vagrantup.com/downloads.html) and install it along with [Vmware](http://www.vmware.com/) or [VirtualBox](https://www.virtualbox.org/)
 
     librarian-puppet install
     vagrant up 
