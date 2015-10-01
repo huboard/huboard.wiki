@@ -24,8 +24,7 @@ Download [Vagrant](http://www.vagrantup.com/downloads.html) and install it along
 
 ## Register App for Github OAuth
 
-Go to https://github.com/settings/applications -> Developer Applications - > Register Newand register your
-application to get the application keys needed for OAuth.
+Go to https://github.com/settings/applications -> Developer Applications -> Register new application to get the app keys needed for OAuth.
 
 - Homepage: `http://localhost:3000`
 - Callback: `http://localhost:3000`
@@ -37,17 +36,17 @@ application to get the application keys needed for OAuth.
 Edit `.env` to set the Client ID and Client Secret provided by
 Github when you registered the application.
 
-#Start the Server
+## Setup Ember Cli
+
+HuBoard uses [Ember.js](http://emberjs.com/) for its client side script. First, download and install [Node.js](https://nodejs.org/en/). Then from the local machine (NOT the VM, ember-cli's watcher can't seem to keep up with the VM's file changes):
+  
+`npm install` This will setup bower in the base of the repo
+
+  cd ember-app
+  npm install
+  
+##Start the Server
     cd /srv/huboard
     bundle exec rails s -b 0.0.0.0
 
-# Developing Javascript locally
-
-The new HuBoard UI is built using emberjs and using ember-tools to build the
-UI's javascript files. In order to develop locally you will need to have
-ember-tools watch the files and build it automatically
-
-`cd ember`
-`npm install ember-tools`
-`ember build -w`
 
