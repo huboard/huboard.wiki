@@ -1,6 +1,6 @@
 # Running HuBoard Locally
 
-## Clone from the Active Development Repo (HuBoard-Web)
+## Clone from the Active Development Repo
 
     git clone git@github.com:huboard/huboard-web.git
 
@@ -19,17 +19,16 @@ Download [Vagrant](http://www.vagrantup.com/downloads.html) and install it along
 
     librarian-puppet install
     vagrant up 
-    vagrant ssh
-    cd /opt/huboard
-    bundle exec shotgun -o 0.0.0.0
+    cd /srv/huboard
+    bundle install
 
-## Register App For Github OAuth
+## Register App for Github OAuth
 
-Go to https://github.com/settings/applications and register your
+Go to https://github.com/settings/applications -> Developer Applications - > Register Newand register your
 application to get the application keys needed for OAuth.
 
-- Homepage URL: Rack: `http://localhost:9393`
-- Callback: Rack: `http://localhost:9393/`
+- Homepage: `http://localhost:3000`
+- Callback: `http://localhost:3000`
 
 ## Configure Your App
 
@@ -38,12 +37,9 @@ application to get the application keys needed for OAuth.
 Edit `.env` to set the Client ID and Client Secret provided by
 Github when you registered the application.
 
-## Spin up a rack server (flavor of your choice)
-
-Note:
-  only if you prefer to work locally
-
-    bundle exec shotgun
+#Start the Server
+    cd /srv/huboard
+    bundle exec rails s -b 0.0.0.0
 
 # Developing Javascript locally
 
