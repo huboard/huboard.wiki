@@ -42,10 +42,18 @@ HuBoard uses [Ember.js](http://emberjs.com/) for its client side script. First, 
   
 `npm install` This will setup bower in the base of the repo
 
-  cd ember-app
-  npm install
+    cd ember-app
+    npm install ember-cli -g
+    npm install
+    ember build
+
+## Developing with Ember
+
+Start the ember watcher so that it recompiles the client code on file change. `cd ember-app && ember build --watch`
   
 ##Start the Server
+    
+    vagrant ssh
     cd /srv/huboard
     bundle exec rails s -b 0.0.0.0
 
