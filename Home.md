@@ -1,7 +1,7 @@
 Table of contents:
 
  * [[Contributing]] 
- * [[Extending HuBoard|Developing Local]] 
+ * [[Extending HuBoard|Local Development]] 
  * [[Deploying HuBoard|Deploying]] 
  * API
    * [[Working with webhooks|Events]]
