@@ -16,7 +16,7 @@ very difficult to support and troubleshoot if you run into any issues.
 
 Clone Huboard:
 
-    git clone https://github.com/rauhryan/huboard.git
+    git clone https://github.com/huboard/huboard-web.git
     cd huboard
 
 Bundle:
@@ -46,6 +46,7 @@ Now you'll need to setup some environment variables on Heroku.
 Customize your values and run the following from your project root:
 
     heroku config:add \
+      BUILDPACK_URL=https://github.com/heroku/heroku-buildpack-multi \
       GITHUB_CLIENT_ID='<your-github-oauth-client>' \
       GITHUB_SECRET='<your-github-oauth-secret>' \
       SECRET_KEY='<your-random-secret-key>' \
