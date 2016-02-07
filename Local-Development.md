@@ -19,6 +19,7 @@ Download [Vagrant](http://www.vagrantup.com/downloads.html) and install it along
 
     librarian-puppet install
     vagrant up 
+    vagrant ssh
     cd /srv/huboard
     bundle install
 
