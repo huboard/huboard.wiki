@@ -8,7 +8,7 @@
 
     rvm use 2.2.1
 
-## Install Dependencies
+## Install Vagrant Dependencies
 
     gem install puppet
     gem install librarian-puppet
@@ -27,8 +27,8 @@ Download [Vagrant](http://www.vagrantup.com/downloads.html) and install it along
 
 Go to https://github.com/settings/applications -> Developer Applications -> Register new application to get the app keys needed for OAuth.
 
-- Homepage: `http://localhost:3000`
-- Callback: `http://localhost:3000`
+- Homepage: `http://localhost:3001`
+- Callback: `http://localhost:3001`
 
 ## Configure Your App
 
@@ -36,12 +36,14 @@ Go to https://github.com/settings/applications -> Developer Applications -> Regi
 
 Edit [`.env`](https://github.com/huboard/huboard-web/blob/master/.env.example) to set the Client ID and Client Secret provided by Github when you registered the application.
 
-## Setup Ember Cli
+## Setup Ember CLI
 
 HuBoard uses [Ember.js](http://emberjs.com/) for its client side script. First, download and install [Node.js](https://nodejs.org/en/). Then from the local machine (NOT the VM, ember-cli's watcher can't seem to keep up with the VM's file changes):
-  
-`npm install` This will setup bower in the base of the repo
 
+    # Install bower in project root
+    npm install
+
+    # Install ember-specific dependencies
     cd ember-app
     npm install ember-cli -g
     npm install
@@ -49,12 +51,15 @@ HuBoard uses [Ember.js](http://emberjs.com/) for its client side script. First, 
 
 ## Developing with Ember
 
-Start the ember watcher so that it recompiles the client code on file change. `cd ember-app && ember build --watch`
-  
+Start the ember watcher so that it recompiles the client code on file change.
+
+```
+cd ember-app
+ember build --watch`
+```
+
 ##Start the Server
     
     vagrant ssh
     cd /srv/huboard
     bundle exec rails s -b 0.0.0.0
-
-
