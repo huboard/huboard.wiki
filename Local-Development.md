@@ -32,10 +32,9 @@ Go to https://github.com/settings/applications -> Developer Applications -> Regi
 
 ## Configure Your App
 
-    cp .env.sample .env
+    cp .env.example .env
 
-Edit `.env` to set the Client ID and Client Secret provided by
-Github when you registered the application.
+Edit [`.env`](https://github.com/huboard/huboard-web/blob/master/.env.example) to set the Client ID and Client Secret provided by Github when you registered the application.
 
 ## Setup Ember Cli
 
