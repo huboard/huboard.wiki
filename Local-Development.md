@@ -6,8 +6,8 @@
 
 ## General Dependencies
 
-1. Ruby 2.2.* | [Install](https://www.ruby-lang.org/en/documentation/installation/) | `rvm use 2.2.1`
-2. Node.js 4.2.* | [Install](https://nodejs.org/en/download/)
+1. [Ruby 2.2.*](https://www.ruby-lang.org/en/documentation/installation/) (`rvm use 2.2.1`)
+2. [Node.js 4.2.*](https://nodejs.org/en/download/)
 3. [VirtualBox](https://www.virtualbox.org/wiki/Downloads) (free) or [VMware](https://www.vagrantup.com/vmware/)
 4. [Vagrant](http://www.vagrantup.com/downloads.html)
 
