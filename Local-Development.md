@@ -4,21 +4,25 @@
 
     git clone git@github.com:huboard/huboard-web.git
 
-## Choose your ruby
+## General Dependencies
 
-    rvm use 2.2.1
+1. Ruby 2.2.* | [Install](https://www.ruby-lang.org/en/documentation/installation/) | `rvm use 2.2.1`
+2. Node.js 4.2.* | [Install](https://nodejs.org/en/download/)
+3. [VirtualBox](https://www.virtualbox.org/wiki/Downloads) (free) or [VMware](https://www.vagrantup.com/vmware/)
+4. [Vagrant](http://www.vagrantup.com/downloads.html)
 
 ## Install Vagrant Dependencies
 
     gem install puppet
     gem install librarian-puppet
+    librarian-puppet install
 
 ## Setup Vagrant with a Virtual Machine
 
-Download [Vagrant](http://www.vagrantup.com/downloads.html) and install it along with [Vmware](http://www.vmware.com/) or [VirtualBox](https://www.virtualbox.org/)
+    vagrant up
 
-    librarian-puppet install
-    vagrant up 
+## Connect to VM and install more dependencies
+
     vagrant ssh
     cd /srv/huboard
     bundle install
