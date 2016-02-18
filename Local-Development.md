@@ -21,11 +21,23 @@
 
     vagrant up
 
+If you get a timeout error, there's probably a virtualization configuration error. The most common providers have a `gui` configuration option ([VirtualBox](https://www.vagrantup.com/docs/virtualbox/configuration.html), [VMware](https://www.vagrantup.com/docs/vmware/configuration.html)) that you can add to our Vagrantfile, which may communicate errors that are not exposed in headless mode.
+
+One common error is:
+
+> T-x/AMD-V hardware acceleration is not available on your system. Your 64-bit guest will fail to detect a 64-bit CPU and will not be able to boot.
+
+Many PCs ship with "hardware virtualization" disabled. This can typically be resolved through a BIOS setting.
+
 ## Connect to VM and install more dependencies
 
     vagrant ssh
     cd /srv/huboard
     bundle install
+
+**Note:** `vagrant ssh` requires that `ssh` be available, which is not true by default on Windows. If it's not available, you should get a helpful message with good advice:
+
+> `ssh` executable not found in any directories in the %PATH% variable. Is an SSH client installed? Try installing Cygwin, MinGW or Git, all of which contain an SSH client.
 
 ## Register App for Github OAuth
 
@@ -53,17 +65,19 @@ HuBoard uses [Ember.js](http://emberjs.com/) for its client side script. First, 
     npm install
     ember build
 
-## Developing with Ember
-
-Start the ember watcher so that it recompiles the client code on file change.
-
-```
-cd ember-app
-ember build --watch`
-```
-
 ##Start the Server
     
     vagrant ssh
     cd /srv/huboard
     bundle exec rails s -b 0.0.0.0
+
+From your host you should now be able to connect to [http://localhost:3001/](http://localhost:3001/) and login with GitHub. You should be asked to grant permissions to the OAuth Application you created earlier.
+
+## Developing with Ember
+
+While working you can start the ember watcher (typically in a separate terminal window) so that it recompiles the client code on file change.
+
+```
+cd ember-app
+ember build --watch`
+```
