@@ -79,5 +79,5 @@ While working you can start the ember watcher (typically in a separate terminal 
 
 ```
 cd ember-app
-ember build --watch`
+ember build --watch
 ```
