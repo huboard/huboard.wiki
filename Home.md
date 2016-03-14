@@ -7,6 +7,53 @@ Table of contents:
    * [[Working with webhooks|Events]]
    * [[Conventions & Embedding Data|Conventions]]
 
+## Creating a HuBoard
+
+  * [[How do I create a new board from my GitHub repository?|Home#creating-board]]
+  * [[What happens when I create a project?|Home#creating-board]]
+  * [[How can I link multiple repositories to a board?|Home#creating-board]]
+  * [[How can I invite collaborators/team members to my HuBoard?|Home#creating-board]]
+  * [[How do I manage permissions for my Board?|Home#creating-board]]
+
+## General Support
+  
+  * [[Does HuBoard need read and write access to my repositories?|Home#support]]
+  * [[How can I request a new feature to be added to HuBoard?|Home#support]]
+  * [[How can I submit a bug report?|Home#support]]
+  * [[Can I delete/remove my project from HuBoard?|Home#support]]
+
+
+#### <a name="creating-board" href="Home#creating-board"></a> Creating a HuBoard
+
+***
+
+##### How do I create a new board from my GitHub repository?
+Creating a new board is simple. Log into HuBoard, select your repository then follow the options for configuring your labels and you're done!
+
+##### What happens when I create a project?
+With HuBoard, project creation centers around GitHub, HuBoard just takes project data makes a Kanban board.
+
+##### How can I link multiple repositories to a board?
+Linking multiple repositories is straight forward and for your convenience we have a short 30 sec video that demonstrates how to link repositories [here.](https://ilos.video/rGQDCv) 
+
+##### How can I invite collaborators/team members to my HuBoard?
+HuBoard's data is GitHubs data. So your HuBoard will have the same collaborators/team members that you have on GitHub.
+
+##### How do I manage permissions for my Board?
+HuBoard matches GitHub’s permissions. 
+i.e. A collaborator granted read only access to your repository in GitHub will only be able to view cards on HuBoard, drag and drop, and editing features will be disabled.
+
+
+
+#### <a name="support" href="Home#support"></a> General Support
+
+***
+
+##### Does HuBoard need read and write access for my repositories?
+Yes, in order to move cards and write to them, along with creating columns HuBoard requires both read and write access. We also ask for email permissions to assist us in supporting you.
+
+For more information on GitHub OAuth Scopes visit this [link.](https://developer.github.com/v3/oauth/#scopes)
+
 ## Guide to customizing your HuBoard
 
   1. [[Customizing column titles|Home#labels-explained]]
