@@ -9,11 +9,11 @@ Table of contents:
 
 ## Creating a HuBoard
 
-  * [[How do I create a new board from my GitHub repository?|Home#creating-board]]
-  * [[What happens when I create a project?|Home#creating-board]]
-  * [[How can I link multiple repositories to a board?|Home#creating-board]]
-  * [[How can I invite collaborators/team members to my HuBoard?|Home#creating-board]]
-  * [[How do I manage permissions for my Board?|Home#creating-board]]
+  * [[How do I create a new board from my GitHub repository?|Make board#creating-board]]
+  * [[What happens when I create a project?|Make board#creating-board]]
+  * [[How can I link multiple repositories to a board?|Make board#creating-board]]
+  * [[How can I invite collaborators/team members to my HuBoard?|Make board#creating-board]]
+  * [[How do I manage permissions for my Board?|Make board#creating-board]]
 
 ## General Support
   
