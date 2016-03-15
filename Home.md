@@ -26,6 +26,12 @@ Table of contents:
 
   * [[What products or services does HuBoard currently integrate with?|Integrations#integrations]]
 
+## Writing Cards
+
+  * [[Do HuBoard cards support any sort of special syntax or styling?|Writing Cards#cards]]
+  * [[Can I add a list of tasks to my HuBoard card?|Writing Cards#cards]]
+  
+
 #### <a name="support" href="Home#support"></a> General Support
 
 ***
