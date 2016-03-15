@@ -14,5 +14,7 @@ The best way to add a feature request would be to:
 To submit a non-critical bug report, take the same approach as adding a feature request.
 1. Check our board to see if a issue card as already been created. 
 2. If card has not been created for your specific bug, create one and add the correct label to the issue card. 
+
+
 NOTE: 
 If the bug is blocking or critical, please reach out to us directly so that we can address the issue as quickly as possible.
