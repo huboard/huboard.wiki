@@ -17,10 +17,10 @@ Table of contents:
 
 ## General Support
   
-  * [[Does HuBoard need read and write access to my repositories?|Home#support]]
-  * [[How can I request a new feature to be added to HuBoard?|Home#support]]
-  * [[How can I submit a bug report?|Home#support]]
-  * [[Can I delete/remove my project from HuBoard?|Home#support]]
+  * [[Does HuBoard need read and write access to my repositories?|General Support#support]]
+  * [[How can I request a new feature to be added to HuBoard?|General Support#support]]
+  * [[How can I submit a bug report?|General Support#support]]
+  * [[Can I delete/remove my project from HuBoard?|General Support#support]]
 
 ## Integrations
 
@@ -32,14 +32,8 @@ Table of contents:
   * [[Can I add a list of tasks to my HuBoard card?|Writing Cards#cards]]
   
 
-#### <a name="support" href="Home#support"></a> General Support
-
 ***
 
-##### Does HuBoard need read and write access for my repositories?
-Yes, in order to move cards and write to them, along with creating columns HuBoard requires both read and write access. We also ask for email permissions to assist us in supporting you.
-
-For more information on GitHub OAuth Scopes visit this [link.](https://developer.github.com/v3/oauth/#scopes)
 
 ## Guide to customizing your HuBoard
 
