@@ -12,6 +12,7 @@ Table of contents:
  * [[Labeling and Milestones|Labeling and Milestones]]
  * [[Writing Cards|Writing Cards]]
  * [[Customizing your HuBoard|Customizing your HuBoard]]
+ * [[HuBoard Enterprise| HuBoard Enterprise]]
 
 ***
 
@@ -63,4 +64,9 @@ Table of contents:
 ## Labeling and Milestones
 
   * [[How do I assign a label to a card?|Labeling and Milestones#labeling]]
+
+
+## HuBoard Enterprise
+
+  *[[Does HuBoard support GitHub Enterprise?|HuBoard Enterprise#enterprise]]
 
