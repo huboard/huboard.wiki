@@ -37,10 +37,10 @@ Table of contents:
 
 ## Guide to customizing your HuBoard
 
-  1. [[Customizing column titles|Home#labels-explained]]
-  1. [[Customizing column order|Home#labels-explained]]
-  1. [[Configuring work in progress limits|Home#labels-explained]]
-  2. [[Linking repositories together|Home#linking-repositories]]
+  * [[Customizing column titles|Home#labels-explained]]
+  * [[Customizing column order|Home#labels-explained]]
+  * [[Configuring work in progress limits|Home#labels-explained]]
+  * [[Linking repositories together|Home#linking-repositories]]
 
 
 
