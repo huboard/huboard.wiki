@@ -45,13 +45,16 @@ Table of contents:
 
 ## Guide to customizing your HuBoard
 
-  * [[Customizing column titles|Home#labels-explained]]
-  * [[Customizing column order|Home#labels-explained]]
-  * [[Configuring work in progress limits|Home#labels-explained]]
-  * [[Linking repositories together|Home#linking-repositories]]
-
-
+  * [[Customizing column titles|Customizing your HuBoard#labels-explained]]
+  * [[Customizing column order|Customizing your HuBoard#labels-explained]]
+  * [[Configuring work in progress limits|Customizing your HuBoard#labels-explained]]
+  * [[Linking repositories together|Customizing your HuBoard#linking-repositories]]
 
 
 ***
+
+
+## Labeling and Milestones
+
+  * [[How do I assign a label to a card?|Labeling and Milestones#labeling]]
 
