@@ -22,6 +22,9 @@ Table of contents:
   * [[How can I submit a bug report?|Home#support]]
   * [[Can I delete/remove my project from HuBoard?|Home#support]]
 
+## Integrations
+
+  * [[What products or services does HuBoard currently integrate with?|Integrations#integrations]]
 
 #### <a name="support" href="Home#support"></a> General Support
 
