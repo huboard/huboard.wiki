@@ -86,7 +86,7 @@ Limited WIP (work in progress) is one of the [six core practices](http://en.wiki
 
 You can easily add a WIP limit to any column by adding `<= #` at end of your column label. It's an attempt to make it as english as possible. So a label like `2 - Working <= 4` reads, the second column on the board, titled working, allows less than or equal to 4 issues of limited work in progress.
 
-#### <a name="linking-repositories" href="Home#linking-repositories">#</a> How to link repositories together
+#### <a name="linking-repositories" href="Home#linking-repositories"></a> How to link repositories together
 
 ***
 
