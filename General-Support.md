@@ -18,3 +18,8 @@ To submit a non-critical bug report, take the same approach as adding a feature 
 
 NOTE: 
 If the bug is blocking or critical, please reach out to us directly so that we can address the issue as quickly as possible.
+
+##### Can I delete/remove my project from HuBoard?
+HuBoard does not have a data base so we do not store projects, if you would like to disable HuBoard on your GitHub repository you can follow this [link.](https://help.github.com/articles/about-third-party-application-restrictions/)
+##### Can I delete cards from my HuBoard?
+Cards in HuBoard cannot be delete, Instead they are archived.
