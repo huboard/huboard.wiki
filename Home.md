@@ -6,7 +6,8 @@ Table of contents:
  * API
    * [[Working with webhooks|Events]]
    * [[Conventions & Embedding Data|Conventions]]
- * [Creating a HuBoard|Make board]
+ * [[Creating a HuBoard|Make board]]
+
 ***
 
 ## Creating a HuBoard
