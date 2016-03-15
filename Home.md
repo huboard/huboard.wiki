@@ -7,6 +7,11 @@ Table of contents:
    * [[Working with webhooks|Events]]
    * [[Conventions & Embedding Data|Conventions]]
  * [[Creating a HuBoard|Make board]]
+ * [[General Support|General Support]]
+ * [[Integrations|Integrations]]
+ * [[Labeling and Milestones|Labeling and Milestones]]
+ * [[Writing Cards|Writing Cards]]
+ * [[Customizing your HuBoard|Customizing your HuBoard]]
 
 ***
 
