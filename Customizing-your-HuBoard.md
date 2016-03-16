@@ -26,11 +26,11 @@ HuBoard's default agile configuration:
 
 >  3 - Done
 
-##### <a name="column-titles" href="Customizing your HuBoard#column-titles"></a>Changing the order of columns
+##### <a name="column-order" href="Customizing your HuBoard#column-order"></a>Changing the order of columns
 
 HuBoard uses the first part of the label to order the columns of your board. It tries to be as forgiving as possible when it orders your labels. An example use case is that you want to add an extra column to your HuBoard called design. You would simply add a label called `3 - Design` and rename the Done label from `3 - Done` to `4 - Done`
 
-##### <a name="column-order" href="Customizing your HuBoard#column-order"></a>Changing the name of the column
+##### <a name="column-titles" href="Customizing your HuBoard#column-titles"></a>Changing the title of the columns
 
 HuBoard uses what ever you put in the middle of the label as the column title. If you ever want to change the title of a column in HuBoard simply rename the label but be careful not to affect the order or the WIP limit.
 
