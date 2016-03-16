@@ -28,10 +28,10 @@ Table of contents:
 
 ## General Support
   
-  * [[Does HuBoard need read and write access to my repositories?|General Support#support]]
-  * [[How can I request a new feature to be added to HuBoard?|General Support#support]]
-  * [[How can I submit a bug report?|General Support#support]]
-  * [[Can I delete/remove my project from HuBoard?|General Support#support]]
+  * [[Does HuBoard need read and write access to my repositories?|General Support#read-write]]
+  * [[How can I request a new feature to be added to HuBoard?|General Support#feature]]
+  * [[How can I submit a bug report?|General Support#bug]]
+  * [[Can I delete/remove my project from HuBoard?|General Support#delete]]
 
 ***
 
@@ -43,7 +43,7 @@ Table of contents:
 
 ## Adding Cards
 
-  * [[Do HuBoard cards support any sort of special syntax or styling?|Adding Cards#cards]]
+  * [[Do HuBoard cards support any sort of special syntax or styling?|Adding Cards#syntax]]
   * [[Can I add a list of tasks to my HuBoard card?|Adding Cards#cards]]
   
 
@@ -52,9 +52,9 @@ Table of contents:
 
 ## Guide to customizing your HuBoard
 
-  * [[Customizing column titles|Customizing your HuBoard#labels-explained]]
-  * [[Customizing column order|Customizing your HuBoard#labels-explained]]
-  * [[Configuring work in progress limits|Customizing your HuBoard#labels-explained]]
+  * [[Customizing column titles|Customizing your HuBoard#column-titles]]
+  * [[Customizing column order|Customizing your HuBoard#column-order]]
+  * [[Configuring work in progress limits|Customizing your HuBoard#wip]]
   * [[Linking repositories together|Customizing your HuBoard#linking-repositories]]
 
 
