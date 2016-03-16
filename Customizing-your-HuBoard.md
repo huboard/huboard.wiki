@@ -26,22 +26,22 @@ HuBoard's default agile configuration:
 
 >  3 - Done
 
-##### Changing the order of columns
+##### <a name="column-titles" href="Customizing your HuBoard#column-titles"></a>Changing the order of columns
 
 HuBoard uses the first part of the label to order the columns of your board. It tries to be as forgiving as possible when it orders your labels. An example use case is that you want to add an extra column to your HuBoard called design. You would simply add a label called `3 - Design` and rename the Done label from `3 - Done` to `4 - Done`
 
-##### Changing the name of the column
+##### <a name="column-order" href="Customizing your HuBoard#column-order"></a>Changing the name of the column
 
 HuBoard uses what ever you put in the middle of the label as the column title. If you ever want to change the title of a column in HuBoard simply rename the label but be careful not to affect the order or the WIP limit.
 
-##### Adding a WIP limit to your HuBoard.
+##### <a name="wip" href="Customizing your HuBoard#wip"></a>Adding a WIP limit to your HuBoard.
 Limited WIP (work in progress) is one of the [six core practices](http://en.wikipedia.org/wiki/Kanban_(development)#Six_core_practices) of Kanban. Heres what it looks like if in HuBoard     
     
 ![wip limit](http://f.cl.ly/items/1S1M031Y3R1G252M0c1O/Screen%20Shot%202014-02-06%20at%205.02.03%20PM.png)
 
 You can easily add a WIP limit to any column by adding `<= #` at end of your column label. It's an attempt to make it as english as possible. So a label like `2 - Working <= 4` reads, the second column on the board, titled working, allows less than or equal to 4 issues of limited work in progress.
 
-#### <a name="linking-repositories" href="Home#linking-repositories">#</a> How to link repositories together
+#### <a name="linking-repositories" href="Customizing your HuBoard#linking-repositories">#</a> How to link repositories together
 
 ***
 
