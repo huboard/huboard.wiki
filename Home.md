@@ -64,7 +64,7 @@ Table of contents:
 
   * [[How do I assign a label to a card?|Labeling and Milestones#labeling]]
   * [[How do I assign a card a milestone?|Labeling and Milestones#labeling]]
-  * [[How do I create a new label in HuBoard?|Labeling and Milestones#labeling]]
+  * [[How do I create a new milestone in HuBoard??|Labeling and Milestones#labeling]]
 
 
 ## HuBoard Enterprise
