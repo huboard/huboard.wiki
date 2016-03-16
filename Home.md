@@ -18,11 +18,11 @@ Table of contents:
 
 ## Creating a HuBoard
 
-  * [[How do I create a new board from my GitHub repository?|Make Board#creating-board]]
+  * [[How do I create a new board from my GitHub repository?|Make Board#create]]
   * [[What happens when I create a project?|Make Board#creating-board]]
-  * [[How can I link multiple repositories to a board?|Make Board#creating-board]]
+  * [[How can I link multiple repositories to a board?|Make Board#link]]
   * [[How can I invite collaborators/team members to my board?|Make Board#invite]]
-  * [[How do I manage permissions for my board?|Make Board#creating-board]]
+  * [[How do I manage permissions for my board?|Make Board#permission]]
 
 ***
 
