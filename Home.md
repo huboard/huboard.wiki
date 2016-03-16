@@ -10,7 +10,7 @@ Table of contents:
  * [[General Support|General Support]]
  * [[Integrations|Integrations]]
  * [[Labeling and Milestones|Labeling and Milestones]]
- * [[Writing Cards|Writing Cards]]
+ * [[Adding Cards|Adding Cards]]
  * [[Customizing your HuBoard|Customizing your HuBoard]]
  * [[HuBoard Enterprise| HuBoard Enterprise]]
 
