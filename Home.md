@@ -41,10 +41,10 @@ Table of contents:
 
 ***
 
-## Writing Cards
+## Adding Cards
 
-  * [[Do HuBoard cards support any sort of special syntax or styling?|Writing Cards#cards]]
-  * [[Can I add a list of tasks to my HuBoard card?|Writing Cards#cards]]
+  * [[Do HuBoard cards support any sort of special syntax or styling?|Adding Cards#cards]]
+  * [[Can I add a list of tasks to my HuBoard card?|Adding Cards#cards]]
   
 
 ***
