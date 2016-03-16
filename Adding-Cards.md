@@ -1,4 +1,4 @@
-## Writing Cards
+## Adding Cards
 
 ##### Do HuBoard cards support any sort of special syntax or styling?
 We plan to implement the Issue and Pull Request templates features as announced [here.](
