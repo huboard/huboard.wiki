@@ -68,5 +68,5 @@ Table of contents:
 
 ## HuBoard Enterprise
 
-  *[[Does HuBoard support GitHub Enterprise?|HuBoard Enterprise#enterprise]]
+  * [[Does HuBoard support GitHub Enterprise?|HuBoard Enterprise#enterprise]]
 
