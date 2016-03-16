@@ -10,7 +10,7 @@ With HuBoard, project creation centers around GitHub, HuBoard just takes project
 ##### How can I link multiple repositories to a board?
 Linking multiple repositories is straight forward and for your convenience we have a short 30 sec video that demonstrates how to link repositories [here.](https://ilos.video/rGQDCv) 
 
-##### How can I invite collaborators/team members to my HuBoard?
+##### <a name="Invite" href="Make Board#creating-board">#</a>How can I invite collaborators/team members to my HuBoard?
 HuBoard's data is GitHubs data. So your HuBoard will have the same collaborators/team members that you have on GitHub.
 
 ##### How do I manage permissions for my Board?
