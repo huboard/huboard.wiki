@@ -20,11 +20,13 @@ HuBoard's default agile configuration:
 
 >  0 - Backlog
 
->  1 - Ready <= 5
+>  1 - Ready
 
->  2 - Working <= 3
+>  2 - Working <= 5
 
->  3 - Done
+>  3 - In Review
+
+>  4 - Done
 
 ##### <a name="column-order" href="Customizing your HuBoard#column-order"></a>Changing the order of columns
 
