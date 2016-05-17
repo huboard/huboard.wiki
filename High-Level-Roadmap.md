@@ -26,6 +26,8 @@ Here is a high level of our roadmap for HuBoard over the remainder of 2016. Alth
   
   - Issue References, this is necessary because the current version of the GitHub API does not provide us the data we need to simply insert reference payloads into our issues
 
+  - Read-only access for non-github users. 
+
 ### Longer Term
 
 - Insights!
