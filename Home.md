@@ -55,6 +55,7 @@ Table of contents:
   * [[Customizing column order|Customizing your HuBoard#column-order]]
   * [[Configuring work in progress limits|Customizing your HuBoard#wip]]
   * [[Linking repositories together|Customizing your HuBoard#linking-repositories]]
+  * [[Filtering and Linking Filtered issues| Customizing your HuBoard#filtering]]
 
 
 ***
