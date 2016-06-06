@@ -66,7 +66,3 @@ Note:
 Milestones are aggregated by the title and **must** be exactly the
 same in order to work. Labels are aggregated by the label's name the
 labels **name and color** must match in order to work.
-
-Filtering:
-
-Filters can be found on the top left of your HuBoard.
