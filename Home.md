@@ -13,7 +13,7 @@ Table of contents:
  * [[Adding Cards|Adding Cards]]
  * [[Customizing your HuBoard|Customizing your HuBoard]]
  * [[HuBoard Enterprise| HuBoard Enterprise]]
-
+ * [[Filtering Issues | Filtering Issues]]
 ***
 
 ## Creating a HuBoard
@@ -71,4 +71,9 @@ Table of contents:
 ## HuBoard Enterprise
 
   * [[Does HuBoard support GitHub Enterprise?|HuBoard Enterprise#enterprise]]
+
+## Filtering Issues
+  * [[How do I filter my cards in HuBoard?| Filtering Issues#filter]]
+  * [[Can I Link and share my Filters?| Filtering Issues#filter]]
+  
 
