@@ -5,7 +5,7 @@ Here is a high level of our roadmap for HuBoard over the remainder of 2016. Alth
 ### Short Term
 
 - Scrollable Columns
-  - Already well underway: https://github.com/huboard/huboard-web/pull/280 . First iteration will affect the milestones view only. There is still discussion over whether the task view even needs column scrolling, or if huge task view columns are symptomatic of a greater problem. 
+  - [x] : https://github.com/huboard/huboard-web/pull/280 . First iteration will affect the milestones view only. There is still discussion over whether the task view even needs column scrolling, or if huge task view columns are symptomatic of a greater problem. 
 
 - Card Redesigns
   - We hear you! There is so much relevant data for issues that we simply do not use... yet. We plan to overhaul HuBoard's cards in May, with simple changes like reducing the issue number size (too big!) and more complex changes like indicating what cards are linked to which. Leading to:
@@ -17,7 +17,7 @@ Here is a high level of our roadmap for HuBoard over the remainder of 2016. Alth
   - Our current set of error messages, warnings, and prompts for current and new users is pretty rough around the edges and we feel its about time to devote some real effort into making it better. More specific details coming later
 
 - Milestone View Performance
-  - Switching to a busy milestone view can be painful! We have identified the principle bottleneck affecting performance and will be greatly improving it.
+  - [x] Switching to a busy milestone view can be painful! We have identified the principle bottleneck affecting performance and will be greatly improving it.
 
 ### Medium Term
 
