@@ -17,8 +17,8 @@ Here is a high level of our roadmap for HuBoard over the remainder of 2016. Alth
 - Dashboard -> Board UX
   - Our current set of error messages, warnings, and prompts for current and new users is pretty rough around the edges and we feel its about time to devote some real effort into making it better. More specific details coming later
 
-- Milestone View Performance
-  - [x] Switching to a busy milestone view can be painful! We have identified the principle bottleneck affecting performance and will be greatly improving it.
+- ~~Milestone View Performance~~
+  - ~~Switching to a busy milestone view can be painful! We have identified the principle bottleneck affecting performance and will be greatly improving it.~~
 
 ### Medium Term
 
@@ -29,9 +29,17 @@ Here is a high level of our roadmap for HuBoard over the remainder of 2016. Alth
 
 - Read-only access for non-github users. 
 
+- Epics
+  - Logical evolution to card relationships is **Epic** issues for High level planning and sub tasking
+
 ### Longer Term
 
 - Insights!
   - Right now the team is evaluating a myriad of options, but we would very much like to report on the interesting and useful data HuBoard + GitHub generates
+
+- Backlog management
+  - Bulk actions; move multiple cards at the same time
+  - Table layout for large backlogs
+  - Card decay, duplication detection, etc
 
 
