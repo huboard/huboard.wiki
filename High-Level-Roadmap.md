@@ -29,7 +29,7 @@ Here is a high level of our roadmap for HuBoard over the remainder of 2016. Alth
 
 - Read-only access for non-github users. 
 
-- Epics
+- Epics [huboard/huboard#674](https://github.com/huboard/huboard/issues/674)
   - Logical evolution to card relationships is **Epic** issues for High level planning and sub tasking
 
 ### Longer Term
