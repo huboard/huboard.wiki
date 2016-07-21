@@ -36,8 +36,8 @@ or, if you'd prefer to name your app yourself:
 Go to https://github.com/settings/applications and register your
 application to get the application keys needed for OAuth.
 
-- URL: `http://<your-app-name>.herokuapp.com`
-- Callback: `http://<your-app-name>.herokuapp.com`
+- URL: `https://<your-app-name>.herokuapp.com`
+- Callback: `https://<your-app-name>.herokuapp.com`
 
 ## 3. Configure Heroku Environment
 
