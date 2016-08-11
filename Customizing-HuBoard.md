@@ -6,7 +6,6 @@ When you first visit any given repository with HuBoard, we offer to to setup the
 
 ![create-board-prompt](https://cloud.githubusercontent.com/assets/1130665/17536574/282f6734-5e53-11e6-8e36-8e0c6f667281.png)
 
-***
 ### Conventions
 
 HuBoard relies on specially formatted labels in your project to work. HuBoard labels use the following pattern.
@@ -24,6 +23,16 @@ Where:
 HuBoard's default agile configuration:
 
 ![column-labels](https://cloud.githubusercontent.com/assets/1130665/17603622/4fbafa34-5fcf-11e6-80db-ecb280b1a64c.png)
+
+### Make your own board
+
+You can skip the board creation process altogether and simply add your own labels to a GitHub repository.
+
+![image](https://cloud.githubusercontent.com/assets/1130665/17604657/f88fa0ac-5fd3-11e6-877d-8b3ad99213f1.png)
+
+Now when I visit https://huboard.com/discorick/repro-repo:
+
+![image](https://cloud.githubusercontent.com/assets/1130665/17604700/2ecfdb14-5fd4-11e6-8bdd-6b1618b23224.png)
 
 ***
 
