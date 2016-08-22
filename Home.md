@@ -18,7 +18,7 @@ Visit our HuBoard at https://huboard.com/huboard/huboard
 ***
 
  * [[FAQ]]
- * [[Customizing HuBoard|Customizing your HuBoard]]
+ * [[Customizing HuBoard|Customizing HuBoard]]
  * [[Working with Webhooks|Events]]
  * [[Conventions & Embedding Data|Conventions]]
  * [[Creating a HuBoard|Make board]]
