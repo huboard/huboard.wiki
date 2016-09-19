@@ -11,14 +11,8 @@ Visit our HuBoard at https://huboard.com/huboard/huboard
  * [[General Support|General Support]]
  * [[Contributing]] 
  * [[HuBoard Enterprise| HuBoard Enterprise]]
-
-### Using HuBoard:
-
-
-***
-
- * [[FAQ]]
  * [[Customizing HuBoard|Customizing HuBoard]]
  * [[Working with Webhooks|Events]]
  * [[Conventions & Embedding Data|Conventions]]
+ * [[FAQ]]
 
