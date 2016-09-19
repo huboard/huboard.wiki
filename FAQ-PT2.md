@@ -70,11 +70,6 @@ In the same way you can assign a user or label to an issue. You can assign miles
 ##### How do I create a new milestone in HuBoard?
 To create a new milestone, at the top right of your board there is a milestone icon. Click the icon and a flag will appear that will say "create milestone". Click the flag and fill out the options.
 
-## HuBoard Enterprise
-
-##### Does HuBoard support GitHub Enterprise?
-Yes! [HuBoard Enterprise](https://enterprise.huboard.com/)
-
 ##Filtering Issues
 
 ####How do I filter issues in huboard?
