@@ -1,4 +1,4 @@
-##Creating a HuBoard
+##Using HuBoard
 
 ##### <a name="create" href="FAQ PT2#create"></a>How do I create a new board from my GitHub repository?
 
@@ -47,3 +47,38 @@ HuBoard does not have a database, so we do not store projects. If you would like
 
 ##### <a name="cards" href="General Support#cards"></a>Can I delete cards from my HuBoard?
 Cards in HuBoard cannot be deleted, just like GitHub issues. Closed cards may be archived to remove them from boards.
+
+##### Integrations
+Our current integrations can be found [here.](https://huboard.com/integrations)
+
+## Adding Cards
+
+##### Do HuBoard cards support any sort of special syntax or styling?
+We plan to implement the Issue and Pull Request templates features as announced [here.](
+https://github.com/blog/2111-issue-and-pull-request-templates)
+
+##### Can I add a list of tasks to my HuBoard card?
+HuBoard cards use GitHub Flavoured Markdown which includes the ability to create task lists.
+
+##### How do I assign a label to a card?
+In your HuBoard, once you have created a card, click on the issue card and there will be a option on the right to assign a label.
+
+##### how do I assign a card to a milestone?
+
+In the same way you can assign a user or label to an issue. You can assign milestones to a card as option on the right.
+
+##### How do I create a new milestone in HuBoard?
+To create a new milestone, at the top right of your board there is a milestone icon. Click the icon and a flag will appear that will say "create milestone". Click the flag and fill out the options.
+
+## HuBoard Enterprise
+
+##### Does HuBoard support GitHub Enterprise?
+Yes! [HuBoard Enterprise](https://enterprise.huboard.com/)
+
+##Filtering Issues
+
+####How do I filter issues in huboard?
+The filter tab can be found in the top left corner of your dashboard.
+
+####Can I link and share my filters?
+To share your filters, Click twice on the filters you would like to apply and you will notice that the Url changes. You can then copy and share that Url with team members.
