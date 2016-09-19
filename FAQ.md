@@ -41,12 +41,6 @@
 
 ***
 
-## HuBoard Enterprise
-
-  * [[Does HuBoard support GitHub Enterprise?|FAQ-PT2#enterprise]]
-
-***
-
 ## Filtering Issues
   * [[How do I filter my cards in HuBoard?|FAQ-PT2#filter]]
   * [[Can I Link and share my Filters?|FAQ-PT2#filter]]
