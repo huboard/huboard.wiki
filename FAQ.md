@@ -32,18 +32,6 @@
 ***
 
 
-## Guide to customizing your HuBoard
-
-  * [[Customizing column titles|Customizing your HuBoard#column-titles]]
-  * [[Customizing column order|Customizing your HuBoard#column-order]]
-  * [[Configuring work in progress limits|Customizing your HuBoard#wip]]
-  * [[Linking repositories together|Customizing your HuBoard#linking-repositories]]
-  * [[Filtering and Linking Filtered issues| Customizing your HuBoard#filtering]]
-
-
-***
-
-
 ## Labeling and Milestones
 
   * [[How do I assign a label to a card?|Labeling and Milestones#labeling]]
