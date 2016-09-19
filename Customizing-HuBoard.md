@@ -38,6 +38,8 @@ Now when I visit https://huboard.com/discorick/repro-repo:
 
 ### Linking repositories together
 
+Links can be created [in HuBoard](https://ilos.video/SWHDqN) OR
+
 Add labels to your repository with the following pattern
 
 >  Link <=> username/repo
