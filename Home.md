@@ -21,7 +21,4 @@ Visit our HuBoard at https://huboard.com/huboard/huboard
  * [[Customizing HuBoard|Customizing HuBoard]]
  * [[Working with Webhooks|Events]]
  * [[Conventions & Embedding Data|Conventions]]
- * [[Integrations|Integrations]]
- * [[Adding Cards|Adding Cards]]
- * [[Filtering Issues | Filtering Issues]]
 
