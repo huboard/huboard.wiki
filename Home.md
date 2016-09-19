@@ -11,8 +11,8 @@ Visit our HuBoard at https://huboard.com/huboard/huboard
  * [[Conventions & Embedding Data|Conventions]]
  * [[Local Development]] 
  * [[Deploying HuBoard|Deploying]] 
- * [[HuBoard Enterprise| HuBoard Enterprise]]
- * [[General Support|General Support]]
+ * [[HuBoard Enterprise| https://enterprise.huboard.com/]]
+ * [[General Support|https://github.com/huboard/huboard/wiki/FAQ-PT2#general-support]]
  * [[Contributing]] 
  * [[FAQ]]
 
