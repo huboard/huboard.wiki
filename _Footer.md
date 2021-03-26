@@ -1,0 +1,1 @@
+Huboard are you still allowing new signups, and still billing people, and refusing to cancel accounts, or respond to support requests?
